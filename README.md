@@ -1,6 +1,6 @@
 # TaskFlow
 
-TaskFlow is a lightweight, responsive task manager built with plain HTML, CSS, and JavaScript.
+TaskFlow is a lightweight, responsive task manager built with plain HTML, CSS, and JavaScript/TypeScript.
 
 ## Features
 
