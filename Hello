@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple, responsive task manager built with HTML, CSS, and JavaScript."
+    />
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Today I am Happy I want The Happy In the Next Yaer 2027</p>
+          <h1>TaskFlow</h1>
+        </div>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark theme">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </header>
+
+      <section class="composer" aria-label="Add a task">
+        <form id="task-form">
+          <label class="sr-only" for="task-input">New task</label>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            placeholder="What needs to be done?"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add task</button>
+        </form>
+      </section>
+
+      <section class="task-section" aria-labelledby="task-heading">
+        <div class="section-heading">
+          <h2 id="task-heading">My tasks</h2>
+          <span id="task-count">0 tasks</span>
+        </div>
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-state" class="empty-state">No tasks yet. Add one above to get started.</p>
+      </section>
+    </main>
+
+    <template id="task-template">
+      <li class="task-item">
+        <button class="task-check" type="button" aria-label="Mark task complete">
+          <span aria-hidden="true"></span>
+        </button>
+        <span class="task-title"></span>
+        <button class="task-delete" type="button" aria-label="Delete task">×</button>
+      </li>
+    </template>
